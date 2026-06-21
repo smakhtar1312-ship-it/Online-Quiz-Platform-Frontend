@@ -1,0 +1,58 @@
+.admin-dashboard {
+  min-height: 100vh;
+  background: #f4f6f9;
+  padding: 40px;
+}
+
+.admin-title {
+  text-align: center;
+  color: #4f46e5;
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+.admin-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.admin-card {
+  width: 280px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.admin-card:hover {
+  transform: translateY(-8px);
+}
+
+.admin-card h3 {
+  color: #4f46e5;
+  margin-bottom: 15px;
+}
+
+.admin-card p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.admin-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.admin-card button:hover {
+  background: #372fcf;
+}
